@@ -20,7 +20,7 @@ class StaffTaskCompletion extends Component
 
         $percentage = $totalCount > 0 ? round(($completedCount / $totalCount) * 100, 2) : 0;
 
-        return view('livewire.staff-task-completion', [
+        return view('livewire.filament.staff.pages.staff-task-completion', [
             'completedCount' => $completedCount,
             'totalCount' => $totalCount,
             'percentage' => $percentage,
